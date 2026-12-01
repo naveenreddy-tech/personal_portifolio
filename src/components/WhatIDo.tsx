@@ -7,6 +7,7 @@ const WhatIDo = () => {
   const setRef = (el: HTMLDivElement | null, index: number) => {
     containerRef.current[index] = el;
   };
+
   useEffect(() => {
     if (ScrollTrigger.isTouch) {
       containerRef.current.forEach((container) => {
@@ -24,12 +25,15 @@ const WhatIDo = () => {
       });
     };
   }, []);
+
   return (
-    <div className="whatIDO">
+    <div className="whatIDO" id="what-i-do">
       <div className="what-box">
-        <h2 className="title">
-          W<span className="hat-h2">HAT</span>
-          <div>
+        <h2 className="title what-title">
+          <div className="what-line-1">
+            W<span className="hat-h2">HAT</span>
+          </div>
+          <div className="what-line-2">
             I<span className="do-h2"> DO</span>
           </div>
         </h2>
@@ -93,20 +97,6 @@ const WhatIDo = () => {
                 Building responsive frontend applications and robust backends from
                 scratch with resilient APIs, efficient databases, and clean architecture.
               </p>
-              <h5>Skillset & tools</h5>
-              <div className="what-content-flex">
-                <div className="what-tags">React.js</div>
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">REST APIs</div>
-                <div className="what-tags">Tailwind CSS</div>
-              </div>
-              <div className="what-arrow"></div>
             </div>
           </div>
           <div
@@ -134,18 +124,6 @@ const WhatIDo = () => {
                 Developing intelligent RAG pipelines, LLM-powered applications,
                 distributed microservices, and real-time WebSocket systems.
               </p>
-              <h5>Skillset & tools</h5>
-              <div className="what-content-flex">
-                <div className="what-tags">LangChain</div>
-                <div className="what-tags">Ollama</div>
-                <div className="what-tags">Vector DB</div>
-                <div className="what-tags">RAG Pipelines</div>
-                <div className="what-tags">Microservices</div>
-                <div className="what-tags">Socket.io</div>
-                <div className="what-tags">JWT Auth</div>
-                <div className="what-tags">Git & GitHub</div>
-              </div>
-              <div className="what-arrow"></div>
             </div>
           </div>
         </div>

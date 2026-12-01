@@ -103,9 +103,10 @@
   position: absolute;
   max-width: 1920px;
   max-height: 1080px;
-  transform: translateX(-50%);
   width: 100%;
-  left: 50%;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
   z-index: 0;
   bottom: 50px;
   pointer-events: inherit;
@@ -165,23 +166,22 @@
 .landing-intro h2 {
   margin: 0;
   color: var(--accentColor);
-  font-size: 22px;
-  font-weight: 300;
-  letter-spacing: 2px;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: var(--wonk, "Unbounded", sans-serif);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
 .landing-intro h1 {
-  margin: 0;
-  letter-spacing: 2px;
-  font-size: 28px;
-  line-height: 28px;
-  font-weight: 500;
-  font-family: "Geist", sans-serif;
+  margin: 4px 0 0 0;
+  letter-spacing: -0.02em;
+  font-size: 38px;
+  line-height: 36px;
+  font-weight: 900;
+  font-family: var(--thu, "Big Shoulders Display", sans-serif);
+  text-transform: uppercase;
 }
-
-/* .landing-intro h1 span {
-   font-weight: 200; 
-} */
 
 .landing-info {
   position: absolute;
@@ -192,37 +192,39 @@
   z-index: 9;
 }
 .landing-info h3 {
-  font-size: 22px;
-  letter-spacing: 2px;
-  font-weight: 300;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  font-family: var(--wonk, "Unbounded", sans-serif);
   color: var(--accentColor);
   margin: 0;
+  text-transform: uppercase;
 }
 .landing-info h2 {
   margin: 0;
-  margin-top: -20px;
+  margin-top: -10px;
   margin-left: 20px;
-  font-family: "Geist", sans-serif;
-  font-weight: 600;
-  font-size: 32px;
-  line-height: 40px;
+  font-family: var(--thu, "Big Shoulders Display", sans-serif);
+  font-weight: 900;
+  font-size: 38px;
+  line-height: 42px;
   position: relative;
   display: flex;
   flex-wrap: nowrap;
   text-transform: uppercase;
-  letter-spacing: 2px;
+  letter-spacing: -0.01em;
 }
 .landing-h2-info-1 {
   position: absolute;
   top: 0;
 }
 h2.landing-info-h2 {
-  color: #c481ff;
-  font-size: 42px;
+  color: var(--accentColor);
+  font-size: 48px;
   width: 120%;
   margin: 0;
-  font-family: "Geist", sans-serif;
-  font-weight: 600;
+  font-family: var(--thu, "Big Shoulders Display", sans-serif);
+  font-weight: 900;
   position: relative;
   margin-left: -5px;
 }

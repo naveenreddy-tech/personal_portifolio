@@ -6,7 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I'm Kommidi Naveen Reddy, a Full Stack Developer with 2+ years of hands-on
+          I&apos;m Kommidi Naveen Reddy, a Full Stack Developer with 2+ years of hands-on
           production experience architecting and delivering scalable web applications
           from concept to deployment. Skilled across React.js and Next.js on the frontend,
           and Node.js, Express.js, NestJS, and Python on the backend — with deep expertise

@@ -1,128 +1,121 @@
+import { Link } from "react-router-dom";
+import {
+  MdArrowOutward,
+  MdHub,
+  MdAutoGraph,
+} from "react-icons/md";
+import { CASE_STUDIES } from "../data/caseStudies";
 import "./styles/Work.css";
-import WorkImage from "./WorkImage";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useGSAP } from "@gsap/react";
-
-gsap.registerPlugin(useGSAP);
-
-const projects = [
-  {
-    title: "NOD India",
-    category: "AEC Global Marketplace (Recent Project)",
-    tools: "React.js, Node.js, Express.js, MongoDB, Tailwind CSS",
-    image: "/images/nodindia.png",
-    link: "https://nodindia.com/",
-  },
-  {
-    title: "Jaimax Community Hub",
-    category: "Real-Time Community & Messaging",
-    tools: "Node.js, Socket.io, React.js, MongoDB, JWT, Express.js",
-    image: "/images/placeholder.webp",
-  },
-  {
-    title: "Enterprise AI Chatbot",
-    category: "Secure On-Premise RAG System",
-    tools: "Python, Ollama, LangChain, Vector DB, Node.js, Express.js",
-    image: "/images/placeholder.webp",
-  },
-  {
-    title: "Jaimax Coin",
-    category: "Cryptocurrency Platform",
-    tools: "React.js, React-Bootstrap, Node.js, Tailwind CSS, RAG Chatbot, Third-Party APIs",
-    image: "/images/placeholder.webp",
-  },
-  {
-    title: "MentorConnect",
-    category: "Mentee & Mentor Booking Platform",
-    tools: "React.js, Node.js, Express.js, MongoDB, Firebase, Zoom API, JWT",
-    image: "/images/karrivo.png",
-    link: "https://karrivo.in/",
-  },
-  {
-    title: "Distributed Backend",
-    category: "Microservices Architecture with API Gateway",
-    tools: "Node.js, Express.js, HTTP Proxy, JWT, REST APIs, MongoDB, PostgreSQL",
-    image: "/images/placeholder.webp",
-  },
-];
 
 const Work = () => {
-  useGSAP(() => {
-    let translateX: number = 0;
-
-    function setTranslateX() {
-      const box = document.getElementsByClassName("work-box");
-      if (!box.length) return 0;
-      const rectLeft = document
-        .querySelector(".work-container")!
-        .getBoundingClientRect().left;
-      const rect = box[0].getBoundingClientRect();
-      const parentWidth = box[0].parentElement!.getBoundingClientRect().width;
-      let padding: number =
-        parseInt(window.getComputedStyle(box[0]).padding) / 2;
-      translateX = rect.width * box.length - (rectLeft + parentWidth) + padding;
-      return translateX;
-    }
-
-    setTranslateX();
-
-    let timeline = gsap.timeline({
-      scrollTrigger: {
-        trigger: ".work-section",
-        start: "top top",
-        end: () => `+=${setTranslateX()}`,
-        scrub: true,
-        pin: true,
-        pinSpacing: true,
-        anticipatePin: 1,
-        invalidateOnRefresh: true,
-        id: "work",
-      },
-    });
-
-    timeline.to(".work-flex", {
-      x: () => -translateX,
-      ease: "none",
-    });
-
-    return () => {
-      timeline.kill();
-      ScrollTrigger.getById("work")?.kill();
-    };
-  }, []);
-
   return (
-    <div className="work-section" id="work">
-      <div className="work-container section-container">
-        <h2>
-          My <span>Work</span>
-        </h2>
-        <div className="work-flex">
-          {projects.map((project, index) => (
-            <div className="work-box" key={index}>
-              <div className="work-info">
-                <div className="work-title">
-                  <h3>0{index + 1}</h3>
+    <section className="work-section" id="work">
+      <div className="work-container">
+        {/* Header Block */}
+        <div className="work-header-block">
+          <div className="work-header-top-row">
+            <span className="work-kicker">03 · PRODUCTION REPOSITORY</span>
+            <Link to="/work" className="work-explore-repo-link">
+              View All 6 Architectural Specs on /work <MdArrowOutward />
+            </Link>
+          </div>
+          <h2 className="work-display-title">
+            SIX SYSTEMS. <span className="work-accent">REAL PRODUCTION.</span>
+          </h2>
+          <p className="work-sublede">
+            Every system below was built for real production demands. Click any system below to inspect
+            the full architecture, what was actually hard, and the engineering decisions.
+          </p>
+        </div>
 
-                  <div>
-                    <h4>{project.title}</h4>
-                    <p>{project.category}</p>
-                  </div>
-                </div>
-                <h4>Tools and features</h4>
-                <p>{project.tools}</p>
+        {/* Case Studies Grid */}
+        <div className="work-cases-grid">
+          {CASE_STUDIES.map((project) => (
+            <div key={project.id} className="work-case-card">
+              <div className="work-case-top">
+                <span className="work-case-num">{project.number}</span>
+                <span className="work-case-badge">{project.badge}</span>
               </div>
-              <WorkImage
-                image={project.image}
-                alt={project.title}
-                link={project.link}
-              />
+
+              <h3 className="work-case-title">
+                <Link to={`/work/${project.slug}`}>{project.title}</Link>
+              </h3>
+              <h4 className="work-case-subtitle">{project.subtitle}</h4>
+
+              <p className="work-case-truth">
+                &ldquo;{project.oneLiner}&rdquo;
+              </p>
+
+              {/* Architecture Pipeline Minimap */}
+              <div className="work-pipeline-minimap">
+                <span className="minimap-label">
+                  <MdHub /> ARCHITECTURE FLOW:
+                </span>
+                <div className="minimap-nodes">
+                  {project.architecture.stages.slice(0, 4).map((stage, i) => (
+                    <span key={stage.name} className="minimap-node">
+                      {stage.name}
+                      {i < 3 && <span className="arrow">&rarr;</span>}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Tech Stack Pills */}
+              <div className="work-tools-row">
+                {project.techStack.frontend.slice(0, 2).map((t) => (
+                  <span key={t} className="work-tool-tag">
+                    {t}
+                  </span>
+                ))}
+                {project.techStack.backend.slice(0, 2).map((t) => (
+                  <span key={t} className="work-tool-tag accent">
+                    {t}
+                  </span>
+                ))}
+                {project.techStack.aiMl?.slice(0, 2).map((t) => (
+                  <span key={t} className="work-tool-tag ai">
+                    {t}
+                  </span>
+                ))}
+                {project.techStack.database.slice(0, 2).map((t) => (
+                  <span key={t} className="work-tool-tag">
+                    {t}
+                  </span>
+                ))}
+              </div>
+
+              {/* Card Footer Actions */}
+              <div className="work-case-actions">
+                <Link
+                  to={`/work/${project.slug}`}
+                  className="work-inspect-btn"
+                >
+                  <MdAutoGraph /> Inspect Architecture &amp; Case Study &rarr;
+                </Link>
+                {project.liveLink && (
+                  <a
+                    href={project.liveLink}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="work-live-btn"
+                  >
+                    Live Site <MdArrowOutward />
+                  </a>
+                )}
+              </div>
             </div>
           ))}
         </div>
+
+        {/* Bottom Banner */}
+        <div className="work-bottom-catalog-cta">
+          <Link to="/work" className="work-all-specs-btn">
+            Explore All 6 Systems &amp; Engineering Case Studies &rarr;
+          </Link>
+        </div>
       </div>
-    </div>
+    </section>
   );
 };
 

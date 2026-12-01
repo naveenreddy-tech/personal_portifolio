@@ -1,0 +1,28 @@
+<svg width="420" height="850" viewBox="0 0 420 850" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="850" fill="#0A080D"/>
+  <rect x="0" y="0" width="420" height="50" fill="#130F19"/>
+  <text x="32" y="32" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="600">9:41</text>
+  
+  <rect x="0" y="50" width="420" height="56" fill="#100C16" stroke="#261E30" stroke-width="1"/>
+  <text x="24" y="84" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="800" font-size="16">ApexLoan Core</text>
+  <text x="300" y="84" fill="#22C55E" font-family="system-ui, sans-serif" font-size="11">● 100% ACID</text>
+
+  <!-- Card 1 -->
+  <rect x="20" y="125" width="380" height="100" rx="12" fill="#181122" stroke="#2B1F38" stroke-width="1"/>
+  <text x="36" y="152" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="11" font-weight="700">DISBURSED VOLUME</text>
+  <text x="36" y="190" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">₹54.8 Cr</text>
+  <text x="36" y="210" fill="#22C55E" font-family="system-ui, sans-serif" font-size="11">● 542k Idempotent Webhooks</text>
+
+  <!-- Card 2 -->
+  <rect x="20" y="240" width="380" height="140" rx="12" fill="#140E1B" stroke="#2B1F38" stroke-width="1"/>
+  <text x="36" y="268" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Recent Bank Transaction</text>
+  <text x="36" y="296" fill="#C2A4FF" font-family="monospace" font-size="12">HDFC Lending · ₹8,50,000</text>
+  <text x="36" y="322" fill="#22C55E" font-family="system-ui, sans-serif" font-size="11">● Verified Double-Entry Ledger</text>
+  <text x="36" y="348" fill="#8C7A95" font-family="monospace" font-size="10">sha256:7f01a942 · Latency: 11ms</text>
+
+  <!-- Card 3 -->
+  <rect x="20" y="400" width="380" height="120" rx="12" fill="#140E1B" stroke="#2B1F38" stroke-width="1"/>
+  <text x="36" y="428" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Duplicate Webhook Guard</text>
+  <text x="36" y="456" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="12">Redis Mutex Lock Filter</text>
+  <text x="36" y="482" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="11">Discarded 1,420 duplicate hits with zero balance mutation</text>
+</svg>

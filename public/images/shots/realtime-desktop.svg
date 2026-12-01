@@ -1,0 +1,52 @@
+<svg width="1400" height="850" viewBox="0 0 1400 850" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="850" fill="#0B0910"/>
+  
+  <!-- Left Server Rail -->
+  <rect x="0" y="0" width="70" height="850" fill="#110C17" stroke="#251B2E" stroke-width="1"/>
+  <rect x="15" y="20" width="40" height="40" rx="12" fill="#C2A4FF"/>
+  <rect x="15" y="80" width="40" height="40" rx="12" fill="#1F1629"/>
+  <rect x="15" y="130" width="40" height="40" rx="12" fill="#1F1629"/>
+
+  <!-- Channel Sidebar -->
+  <rect x="70" y="0" width="240" height="850" fill="#140E1C" stroke="#251B2E" stroke-width="1"/>
+  <text x="94" y="40" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="16">PulseSync Cluster</text>
+  <text x="94" y="60" fill="#22C55E" font-family="system-ui, sans-serif" font-size="11">● 10,482 Active Sockets</text>
+
+  <text x="94" y="110" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="11" font-weight="600">CHANNELS (REDIS SHARDED)</text>
+  <rect x="84" y="125" width="212" height="36" rx="6" fill="#261A34"/>
+  <text x="100" y="148" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="13"># global-stream</text>
+  <text x="100" y="190" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="13"># engineering-war-room</text>
+  <text x="100" y="230" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="13"># incident-response</text>
+  <text x="100" y="270" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="13"># voice-subcluster-east</text>
+
+  <!-- Node Health Widget -->
+  <rect x="84" y="720" width="212" height="100" rx="10" fill="#1B1324" stroke="#2D1F38" stroke-width="1"/>
+  <text x="98" y="744" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Cluster Topology</text>
+  <text x="98" y="766" fill="#8C7A95" font-family="monospace" font-size="11">Node 1 (US-East): 3.2k WSS</text>
+  <text x="98" y="784" fill="#8C7A95" font-family="monospace" font-size="11">Node 2 (EU-Cent): 4.1k WSS</text>
+  <text x="98" y="802" fill="#22C55E" font-family="monospace" font-size="11">Redis Pub/Sub: 18ms latency</text>
+
+  <!-- Chat Area Header -->
+  <rect x="310" y="0" width="1090" height="64" fill="#120D18" stroke="#251B2E" stroke-width="1"/>
+  <text x="340" y="38" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="16"># global-stream</text>
+  <text x="460" y="38" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="12">Bi-directional FIFO sequenced event network with 0.00% packet loss</text>
+
+  <!-- Message Stream -->
+  <rect x="340" y="90" width="48" height="48" rx="24" fill="#C2A4FF"/>
+  <text x="404" y="112" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="14">Alex Chen <tspan fill="#8C7A95" font-size="11" font-weight="400">10:48:02 · ACK: #msg-9481</tspan></text>
+  <text x="404" y="136" fill="#EAE5EC" font-family="system-ui, sans-serif" font-size="13.5">Deployment confirmed on EU-Central cluster. Redis pub/sub adapter handling 4,200 msg/sec with sub-20ms broadcast.</text>
+
+  <rect x="340" y="170" width="48" height="48" rx="24" fill="#7C3AED"/>
+  <text x="404" y="192" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="14">Sarah Jenkins <tspan fill="#8C7A95" font-size="11" font-weight="400">10:48:09 · ACK: #msg-9482</tspan></text>
+  <text x="404" y="216" fill="#EAE5EC" font-family="system-ui, sans-serif" font-size="13.5">Testing mobile reconnection simulation under packet loss: monotonic sequence IDs re-hydrated 14 missed messages seamlessly.</text>
+
+  <!-- Graph Widget embedded in chat -->
+  <rect x="404" y="240" width="600" height="150" rx="10" fill="#1A1224" stroke="#2D1F38" stroke-width="1"/>
+  <text x="424" y="266" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">REAL-TIME PACKET THROUGHPUT (LAST 60 SECONDS)</text>
+  <path d="M430 350 L480 320 L530 330 L580 290 L630 305 L680 270 L730 280 L780 250 L830 260 L880 230 L930 240 L980 220" stroke="#C2A4FF" stroke-width="3" fill="none"/>
+  <text x="430" y="380" fill="#8C7A95" font-family="monospace" font-size="11">Peak: 12,400 events/sec · P99 Latency: 16.4ms · Zero Dropped Handshakes</text>
+
+  <!-- Input Bar -->
+  <rect x="340" y="760" width="1020" height="54" rx="12" fill="#1C1425" stroke="#372648" stroke-width="1"/>
+  <text x="364" y="792" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="14">Message #global-stream with persistent monotonic sequence ID...</text>
+</svg>

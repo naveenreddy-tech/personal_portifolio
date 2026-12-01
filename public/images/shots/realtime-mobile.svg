@@ -1,0 +1,29 @@
+<svg width="420" height="850" viewBox="0 0 420 850" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="850" fill="#0B0910"/>
+  <rect x="0" y="0" width="420" height="50" fill="#110C17"/>
+  <text x="32" y="32" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="600">9:41</text>
+  
+  <rect x="0" y="50" width="420" height="56" fill="#140E1C" stroke="#251B2E" stroke-width="1"/>
+  <text x="24" y="84" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="15"># global-stream</text>
+  <text x="280" y="84" fill="#22C55E" font-family="system-ui, sans-serif" font-size="11">● 10.4k Active</text>
+
+  <!-- Messages -->
+  <rect x="20" y="130" width="380" height="90" rx="10" fill="#191122" stroke="#2A1D36" stroke-width="1"/>
+  <text x="34" y="156" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Alex Chen · 10:48 AM</text>
+  <text x="34" y="180" fill="#EAE5EC" font-family="system-ui, sans-serif" font-size="12">EU-Central cluster online. Redis pub/sub handling 4.2k msg/s.</text>
+  <text x="34" y="202" fill="#8C7A95" font-family="monospace" font-size="10">ACK: #msg-9481 · Latency: 14ms</text>
+
+  <rect x="20" y="240" width="380" height="100" rx="10" fill="#191122" stroke="#2A1D36" stroke-width="1"/>
+  <text x="34" y="266" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Sarah Jenkins · 10:49 AM</text>
+  <text x="34" y="290" fill="#EAE5EC" font-family="system-ui, sans-serif" font-size="12">Monotonic sequence IDs verified: zero packet loss during reconnection.</text>
+
+  <!-- Mini Chart -->
+  <rect x="20" y="360" width="380" height="120" rx="10" fill="#140E1C" stroke="#251B2E" stroke-width="1"/>
+  <text x="34" y="386" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="700">CLUSTER DISPATCH METRICS</text>
+  <path d="M34 440 L80 420 L130 430 L180 400 L230 410 L280 390 L330 385 L380 375" stroke="#C2A4FF" stroke-width="2" fill="none"/>
+  <text x="34" y="465" fill="#22C55E" font-family="monospace" font-size="10">100% Message Delivery · 0 Drops</text>
+
+  <!-- Input -->
+  <rect x="16" y="760" width="388" height="54" rx="27" fill="#191122" stroke="#322242" stroke-width="1"/>
+  <text x="36" y="792" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="12">Message #global-stream...</text>
+</svg>

@@ -9,7 +9,7 @@
 
 .techstack-container {
   width: var(--cWidth);
-  max-width: var(--cMaxWidth, 1920px);
+  max-width: var(--cMaxWidth, 1360px);
   margin: 0 auto;
   display: flex;
   flex-direction: column;
@@ -31,12 +31,13 @@
   color: rgba(234, 229, 236, 0.7);
   padding: 8px 20px;
   border-radius: 9999px;
+  font-family: var(--sg, "Schibsted Grotesk", sans-serif);
   font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.05em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
   cursor: pointer;
   transition: all 0.2s ease;
-  font-family: inherit;
 }
 
 .techstack-filter-btn:hover {
@@ -123,6 +124,7 @@
 }
 
 .techstack-name {
+  font-family: var(--sg, "Schibsted Grotesk", sans-serif);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -131,11 +133,12 @@
 }
 
 .techstack-category-tag {
-  font-size: 10px;
-  font-weight: 500;
+  font-family: var(--wonk, "Unbounded", sans-serif);
+  font-size: 9px;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: rgba(234, 229, 236, 0.4);
+  letter-spacing: 0.1em;
+  color: rgba(234, 229, 236, 0.45);
 }
 
 .techstack-card:hover .techstack-category-tag {

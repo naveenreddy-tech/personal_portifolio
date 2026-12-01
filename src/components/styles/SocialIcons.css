@@ -47,18 +47,20 @@
   position: absolute;
   z-index: 99;
   display: flex;
-  gap: 5px;
+  gap: 8px;
   bottom: 40px;
   right: 0;
   width: auto;
   text-wrap: nowrap;
-  letter-spacing: 4px;
-  font-size: 15px;
+  font-family: var(--wonk, "Unbounded", sans-serif);
+  letter-spacing: 0.15em;
+  font-size: 12px;
   line-height: 15px;
-  font-weight: 600;
-  color: #5e5e5e;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #8a888c;
   cursor: pointer;
-  transition: 0.5s;
+  transition: 0.4s;
   transform-origin: left bottom;
   transform: translateX(100%) rotateZ(-90deg);
 }
@@ -93,11 +95,11 @@ div.resume-button span {
 @media only screen and (min-width: 768px) {
   .resume-button {
     transform: none;
-    font-size: 20px;
-    line-height: 20px;
+    font-size: 14px;
+    line-height: 18px;
   }
   div.resume-button span {
-    font-size: 23px;
+    font-size: 18px;
     margin-top: -1.5px;
   }
 }

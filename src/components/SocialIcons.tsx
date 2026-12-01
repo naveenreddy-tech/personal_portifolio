@@ -91,7 +91,7 @@ const SocialIcons = () => {
       </div>
       <a
         className="resume-button"
-        href="https://portfolio-hdm8.vercel.app/"
+        href="/resume.pdf"
         target="_blank"
         rel="noreferrer"
       >

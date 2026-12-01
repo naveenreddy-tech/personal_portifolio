@@ -1,0 +1,24 @@
+<svg width="420" height="850" viewBox="0 0 420 850" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="850" fill="#0C0A0E"/>
+  <rect x="0" y="0" width="420" height="50" fill="#140F18"/>
+  <text x="32" y="32" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="600">9:41</text>
+  
+  <!-- Header -->
+  <rect x="0" y="50" width="420" height="56" fill="#140F18" stroke="#2B1F38" stroke-width="1"/>
+  <text x="24" y="84" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="800" font-size="16">NOD INDIA</text>
+  <text x="300" y="84" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="11">AEC Marketplace</text>
+
+  <!-- Blueprint Card 1 -->
+  <rect x="20" y="130" width="380" height="240" rx="12" fill="#1A1322" stroke="#2B1F38" stroke-width="1"/>
+  <rect x="36" y="146" width="348" height="120" rx="8" fill="#251B30"/>
+  <text x="140" y="210" fill="#8C7A95" font-family="monospace" font-size="12">[CAD Blueprint Plan 01]</text>
+  <text x="36" y="290" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="14">Modern Minimalist Villa - 4,200 sq.ft</text>
+  <text x="36" y="312" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="12">Structural &amp; Electrical Drawings · Sub-100ms Faceted Search</text>
+
+  <!-- Blueprint Card 2 -->
+  <rect x="20" y="390" width="380" height="240" rx="12" fill="#1A1322" stroke="#2B1F38" stroke-width="1"/>
+  <rect x="36" y="406" width="348" height="120" rx="8" fill="#251B30"/>
+  <text x="140" y="470" fill="#8C7A95" font-family="monospace" font-size="12">[Commercial Tower Blueprint]</text>
+  <text x="36" y="550" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="14">Commercial Workspace Complex</text>
+  <text x="36" y="572" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="12">Cloudinary Responsive AVIF Delivery (1.15s LCP)</text>
+</svg>

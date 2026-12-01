@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import HoverLinks from "./HoverLinks";
 import { gsap } from "gsap";
@@ -28,24 +29,25 @@ const Navbar = () => {
     links.forEach((elem) => {
       let element = elem as HTMLAnchorElement;
       element.addEventListener("click", (e) => {
-        if (window.innerWidth > 1024) {
+        let section = element.getAttribute("data-href");
+        if (section && section.startsWith("#") && window.innerWidth > 1024) {
           e.preventDefault();
-          let elem = e.currentTarget as HTMLAnchorElement;
-          let section = elem.getAttribute("data-href");
           smoother.scrollTo(section, true, "top top");
         }
       });
     });
+
     window.addEventListener("resize", () => {
       ScrollSmoother.refresh(true);
     });
   }, []);
+
   return (
     <>
       <div className="header">
-        <a href="/#" className="navbar-title" data-cursor="disable">
+        <Link to="/" className="navbar-title" data-cursor="disable">
           Naveen Reddy
-        </a>
+        </Link>
         <a
           href="mailto:naveenreddy67045@gmail.com"
           className="navbar-connect"
@@ -65,14 +67,14 @@ const Navbar = () => {
             </a>
           </li>
           <li>
-            <a data-href="#work" href="#work">
+            <Link to="/work" className="nav-work-link">
               <HoverLinks text="WORK" />
-            </a>
+            </Link>
           </li>
           <li>
-            <a data-href="#contact" href="#contact">
+            <Link to="/contact" className="nav-contact-link">
               <HoverLinks text="CONTACT" />
-            </a>
+            </Link>
           </li>
         </ul>
       </div>

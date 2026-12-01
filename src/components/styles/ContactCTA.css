@@ -1,0 +1,199 @@
+.contact-cta-section {
+  width: 100%;
+  position: relative;
+  background-color: #0b080c;
+  color: #eae5ec;
+  font-family: var(--sg, "Schibsted Grotesk", sans-serif);
+  padding: clamp(70px, 9vw, 120px) 0 60px 0;
+  border-top: 1px solid rgba(194, 164, 255, 0.12);
+  box-sizing: border-box;
+}
+
+.contact-cta-container {
+  max-width: var(--cMaxWidth, 1360px);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 3.5vw, 48px);
+  box-sizing: border-box;
+}
+
+.cta-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cta-num {
+  font-family: var(--wonk, "Unbounded", sans-serif);
+  font-weight: 900;
+  font-size: 13px;
+  color: var(--accentColor, #c2a4ff);
+  background: rgba(194, 164, 255, 0.12);
+  padding: 3px 10px;
+  border-radius: 9999px;
+  border: 1px solid rgba(194, 164, 255, 0.3);
+}
+
+.cta-label {
+  font-family: var(--sg, "Schibsted Grotesk", sans-serif);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(234, 229, 236, 0.6);
+}
+
+.cta-title {
+  font-family: var(--thu, "Big Shoulders Display", sans-serif);
+  font-size: clamp(44px, 8vw, 110px);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.9;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  margin: 20px 0 0 0;
+}
+
+.cta-wonk {
+  font-family: var(--wonk, "Unbounded", sans-serif);
+  font-weight: 900;
+  font-size: 0.78em;
+  letter-spacing: -0.035em;
+  color: var(--accentColor, #c2a4ff);
+  display: inline-block;
+  transform: skewX(-5deg);
+  text-shadow: 0 0 24px rgba(194, 164, 255, 0.45);
+}
+
+.cta-lede {
+  max-width: 54ch;
+  margin: 24px 0 0 0;
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.6;
+  color: rgba(234, 229, 236, 0.8);
+  font-weight: 400;
+}
+
+.cta-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.cta-main-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--accentColor, #c2a4ff);
+  color: #0b080c;
+  font-family: var(--thu, "Big Shoulders Display", sans-serif);
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 4px 24px rgba(194, 164, 255, 0.35);
+  transition: all 0.25s cubic-bezier(0.16, 0.84, 0.28, 1);
+}
+
+.cta-main-btn:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 32px rgba(194, 164, 255, 0.55);
+}
+
+.cta-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: #eae5ec;
+  font-family: var(--sg, "Schibsted Grotesk", sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 16px 28px;
+  border-radius: 6px;
+  border: 1px solid rgba(194, 164, 255, 0.25);
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.cta-secondary-btn:hover {
+  border-color: var(--accentColor, #c2a4ff);
+  color: var(--accentColor, #c2a4ff);
+  background: rgba(194, 164, 255, 0.06);
+}
+
+.cta-footer-bar {
+  margin-top: clamp(60px, 8vw, 90px);
+  padding-top: 32px;
+  border-top: 2px solid rgba(194, 164, 255, 0.15);
+}
+
+.cta-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.cta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  background: rgba(194, 164, 255, 0.05);
+  border: 1px solid rgba(194, 164, 255, 0.2);
+  border-radius: 9999px;
+  color: #eae5ec;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.cta-pill:hover {
+  background: var(--accentColor, #c2a4ff);
+  border-color: var(--accentColor, #c2a4ff);
+  color: #0b080c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 18px rgba(194, 164, 255, 0.35);
+}
+
+.cta-cols {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-top: 1px solid rgba(194, 164, 255, 0.1);
+  padding-top: 20px;
+  font-size: 13px;
+  color: rgba(234, 229, 236, 0.7);
+}
+
+.cta-cols b {
+  color: var(--accentColor, #c2a4ff);
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .cta-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cta-main-btn,
+  .cta-secondary-btn {
+    justify-content: center;
+    width: 100%;
+  }
+  .cta-cols {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

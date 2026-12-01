@@ -1,0 +1,51 @@
+<svg width="1400" height="850" viewBox="0 0 1400 850" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="850" fill="#0B0910"/>
+  
+  <!-- Left Nav -->
+  <rect x="0" y="0" width="240" height="850" fill="#120E1A" stroke="#271F32" stroke-width="1"/>
+  <text x="28" y="44" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="800" font-size="17">NexusEdge Gateway</text>
+  <text x="28" y="62" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="11">Perimeter Routing Mesh</text>
+
+  <rect x="18" y="100" width="204" height="38" rx="8" fill="#241932"/>
+  <text x="34" y="124" fill="#C2A4FF" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Routing &amp; Circuit Breakers</text>
+  <text x="34" y="164" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="13">Token Bucket Rate Limiter</text>
+  <text x="34" y="204" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="13">Distributed Tracing</text>
+  <text x="34" y="244" fill="#8C7A95" font-family="system-ui, sans-serif" font-size="13">JWT Claim Injection</text>
+
+  <!-- Header -->
+  <rect x="240" y="0" width="1160" height="64" fill="#100C16" stroke="#271F32" stroke-width="1"/>
+  <text x="270" y="38" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="15">Proxy Ingress Status: Active · 5 Downstream Microservices</text>
+  <text x="1200" y="38" fill="#22C55E" font-family="monospace" font-size="12">Overhead: 1.8ms</text>
+
+  <!-- Microservice Topology Cards -->
+  <rect x="270" y="90" width="250" height="130" rx="12" fill="#171120" stroke="#2B1F38" stroke-width="1"/>
+  <text x="290" y="118" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="14">Auth Service</text>
+  <text x="290" y="138" fill="#22C55E" font-family="system-ui, sans-serif" font-size="11">● HEALTHY · Circuit CLOSED</text>
+  <text x="290" y="170" fill="#8C7A95" font-family="monospace" font-size="11">Port: :4001 · 2,400 req/s</text>
+  <text x="290" y="195" fill="#C2A4FF" font-family="monospace" font-size="11">JWT RSA-256 Verified</text>
+
+  <rect x="540" y="90" width="250" height="130" rx="12" fill="#171120" stroke="#2B1F38" stroke-width="1"/>
+  <text x="560" y="118" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="14">Catalog Service</text>
+  <text x="560" y="138" fill="#22C55E" font-family="system-ui, sans-serif" font-size="11">● HEALTHY · Circuit CLOSED</text>
+  <text x="560" y="170" fill="#8C7A95" font-family="monospace" font-size="11">Port: :4002 · 1,800 req/s</text>
+  <text x="560" y="195" fill="#8C7A95" font-family="monospace" font-size="11">Cache Hit Rate: 91%</text>
+
+  <rect x="810" y="90" width="250" height="130" rx="12" fill="#171120" stroke="#2B1F38" stroke-width="1"/>
+  <text x="830" y="118" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="14">Payments &amp; Ledger</text>
+  <text x="830" y="138" fill="#22C55E" font-family="system-ui, sans-serif" font-size="11">● HEALTHY · Circuit CLOSED</text>
+  <text x="830" y="170" fill="#8C7A95" font-family="monospace" font-size="11">Port: :4003 · 620 req/s</text>
+  <text x="830" y="195" fill="#22C55E" font-family="monospace" font-size="11">Idempotent Webhooks</text>
+
+  <rect x="1080" y="90" width="280" height="130" rx="12" fill="#171120" stroke="#2B1F38" stroke-width="1"/>
+  <text x="1100" y="118" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="14">Notifications Hub</text>
+  <text x="1100" y="138" fill="#F59E0B" font-family="system-ui, sans-serif" font-size="11">● ISOLATED · Degraded</text>
+  <text x="1100" y="170" fill="#8C7A95" font-family="monospace" font-size="11">Fallback Cache Triggered</text>
+  <text x="1100" y="195" fill="#22C55E" font-family="monospace" font-size="11">Zero Cascading Impact</text>
+
+  <!-- Real-time Traffic Graph -->
+  <rect x="270" y="250" width="1090" height="550" rx="14" fill="#140E1B" stroke="#2B1F38" stroke-width="1"/>
+  <text x="300" y="286" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="15">Incoming Ingress Traffic &amp; Rate-Limiter Throttling</text>
+  <path d="M300 480 Q450 320 600 450 T900 380 T1300 320" stroke="#C2A4FF" stroke-width="3" fill="none"/>
+  <path d="M300 520 Q450 490 600 510 T900 500 T1300 490" stroke="#22C55E" stroke-width="2" stroke-dasharray="6,6" fill="none"/>
+  <text x="300" y="580" fill="#8C7A95" font-family="monospace" font-size="12">Peak Traffic: 18,400 req/sec · Dropped Unauthorized Bots: 100% · Core API SLA: 99.99%</text>
+</svg>
